@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask POST Example</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Flask POST Parameter Parsing</h2>
+
+    <form method="POST" action="/form">
+        <label>Nama</label>
+        <input type="text" name="name" placeholder="Masukkan nama">
+
+        <label>Umur</label>
+        <input type="text" name="age" placeholder="Masukkan umur">
+
+        <button type="submit">Kirim</button>
+    </form>
+
+
+</body>
+</html>
